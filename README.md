@@ -3,17 +3,18 @@
 ### Rana Muhammad Muzammil  
 💻 **Python Backend, AI Systems & Full-Stack Engineer**
 
-I architect and deploy production-grade AI pipelines, autonomous workflow agents, and full-stack web applications using **Python, FastAPI, TypeScript, Next.js, and PostgreSQL**. Focused on reliable backend engineering, retrieval-augmented generation (RAG), multi-agent orchestration, and containerized cloud deployments.
+I architect and deploy production-grade AI pipelines, zero-trust agent security gateways, Model Context Protocol (MCP) servers, and full-stack web applications using **Python, FastAPI, TypeScript, Next.js, PostgreSQL, and Redis**. Focused on reliable backend engineering, retrieval-augmented generation (RAG), isolated container sandboxing, and multi-agent orchestration.
 
 ---
 
 # 🧑‍💻 What I Build & Work On
 
-- 🤖 **AI Agents & RAG Pipelines:** Designing self-hosted document Q&A systems, structured LLM evaluation workflows, and multi-agent pipelines with **LangChain, Google Gemini API, and pgvector**
-- ⚙️ **Workflow Automation & APIs:** Building fault-tolerant backend services, webhook processors, and B2B orchestration flows with **FastAPI, n8n, Node.js, and PostgreSQL**
+- 🛡️ **AI Security, MCP & Evaluation Infrastructure:** Building zero-trust reverse proxies (EU Cyber Resilience Act aligned), air-gapped Docker code sandboxes, self-hosted **MCP servers**, and deterministic **RAG & agent trajectory evaluation harnesses**
+- 🤖 **AI Agents & RAG Pipelines:** Designing self-hosted document Q&A engines, hybrid dense/sparse retrieval (`pgvector` + RRF), and multi-agent workflows with **LangChain, Google Gemini API, and FastAPI**
+- ⚙️ **Workflow Automation & APIs:** Engineering fault-tolerant backend services, HMAC-signed webhook processors, and B2B orchestration flows with **FastAPI, n8n, Redis, Node.js, and PostgreSQL**
 - 🏗️ **Full-Stack & Mobile Systems:** Shipping end-to-end TypeScript applications (**Next.js, React, Prisma/Drizzle**) and native **Android (Kotlin)** utilities
-- 🐳 **Infrastructure & Deployment:** Containerizing services with **Docker & Docker Compose** across **Linux/Ubuntu**, **Vercel**, **Railway**, and **Vultr Cloud**
-- 💬 **Ask me about:** `Python`, `FastAPI`, `RAG / pgvector`, `n8n Automation`, `Next.js`, `PostgreSQL`, `Docker`
+- 🐳 **Infrastructure & Deployment:** Containerizing isolated workloads with **Docker & Docker Compose** across **Linux/Ubuntu**, **Vercel**, **Railway**, and **Vultr Cloud**
+- 💬 **Ask me about:** `Python`, `FastAPI`, `MCP & AI Agents`, `RAG / pgvector`, `AI Security (EU CRA)`, `n8n Automation`, `PostgreSQL & Redis`, `Docker`
 - 📫 **Reach me at:** [rmmuzamilofficial@gmail.com](mailto:rmmuzamilofficial@gmail.com)
 
 ---
@@ -34,11 +35,14 @@ I architect and deploy production-grade AI pipelines, autonomous workflow agents
 
 ---
 
-# 🚀 Selected Production Systems
+# 🚀 Selected Production & Open-Source Systems
 
 | System | Architecture & Core Capabilities | Stack |
 | :--- | :--- | :--- |
-| **VendorMind Ops** | Autonomous RFQ sourcing & counter-offer agent with human-in-the-loop approvals and a hash-chained audit ledger | `Python` · `Serverless LLM` · `Vultr Cloud` |
+| **[agent-cra-gateway](https://github.com/rm-muzammil/agent-cra-gateway)** | Zero-trust AI Agent Permission Gateway & EU CRA reverse proxy with short-lived HMAC tokens, recursive PII/secret redaction, Redis atomic budget caps, HITL approvals, SHA-256 hash-chained audit ledger, and CycloneDX 1.5 SBOM | `Python` · `FastAPI` · `PostgreSQL` · `Redis` · `Docker` |
+| **[mcp-sandbox-server](https://github.com/rm-muzammil/mcp-sandbox-server)** | Self-hosted Model Context Protocol (MCP) server (`HTTP` + `stdio` bridge) with air-gapped `--network none` Docker Python execution, three-layer read-only PostgreSQL inspection, and HMAC-signed `n8n` webhooks | `Python` · `FastAPI` · `MCP` · `PostgreSQL` · `Docker` |
+| **[rag-eval-harness](https://github.com/rm-muzammil/rag-eval-harness)** | Automated RAG & agent trajectory evaluation harness featuring hybrid `pgvector` + `tsvector` RRF retrieval, deterministic `Recall@K`/`MRR`/`NDCG@K`, abstention grading, and CI regression gates | `Python` · `FastAPI` · `pgvector` · `PostgreSQL` · `Typer` |
+| **VendorMind Ops** | Autonomous RFQ sourcing & counter-offer agent with human-in-the-loop approvals, sandboxed CSV containment, and a hash-chained decision ledger | `Python` · `Serverless LLM` · `Docker` · `Vultr Cloud` |
 | **Multi-Agent Research System** | 5-agent automated pipeline (Planner, Researcher, Fact Checker, Analyst, Writer) with persistent report tracking | `n8n` · `Google Gemini API` · `Next.js` · `PostgreSQL` |
 | **GDPR RAG Chatbot** | Self-hosted, containerized document Q&A engine engineered for isolated on-premise privacy compliance | `Python` · `FastAPI` · `LangChain` · `pgvector` · `Docker` |
 | **Cartify & Messaging SaaS** | Multi-tenant e-commerce and omnichannel customer messaging backends with RBAC and Stripe webhook processing | `TypeScript` · `Next.js` · `Prisma` · `PostgreSQL` |
@@ -77,6 +81,7 @@ I architect and deploy production-grade AI pipelines, autonomous workflow agents
 ## Databases, Cloud & DevOps
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
   <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
